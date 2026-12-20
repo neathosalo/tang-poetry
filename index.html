@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>邢家唐诗馆</title>
+<link rel="stylesheet" href="style.css">
+<header><button id="menu" aria-label="开关目录">☰</button><strong><i>邢</i> 邢家唐诗馆</strong><small id="edition"></small><a hidden id="home">返回放映室</a><button id="size" aria-label="调整字号">字 号</button><button id="save">收藏</button></header>
+<aside><input type="search" id="q" placeholder="搜诗题、诗人、诗句" aria-label="搜索"><nav id="tabs"></nav><small id="count"></small><section id="list"></section></aside>
+<main><div class="page"><div id="number"></div><h1 id="title"></h1><button id="by"></button><article id="lines"></article>
+<div id="note" role="status"></div><details id="all"><summary>原盘注释</summary><div id="notes"></div></details><details id="bio"><summary>诗人小传</summary><div id="life"></div></details>
+<details id="painting"><summary>展开画卷</summary><img id="art" alt="原盘画作"><button id="change">换一幅</button></details>
+<small id="source"></small></div></main>
+<footer><button id="prev">‹ 上一首</button><button id="play" aria-label="播放或暂停">▶</button><div id="progress"><div id="caption"></div><input type="range" min="0" max="1000" value="0" id="seek" aria-label="播放进度"></div><time id="clock"></time><button id="speed">1×</button><button id="auto" aria-pressed="false">连播</button><button id="next">下一首 ›</button></footer>
+<audio id="sound" preload="metadata"></audio><script src="library.js"></script><script src="app.js"></script></html>
